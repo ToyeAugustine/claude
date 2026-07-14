@@ -1,0 +1,68 @@
+@import "@fontsource/cormorant-garamond/400.css";
+@import "@fontsource/cormorant-garamond/500.css";
+@import "@fontsource/cormorant-garamond/600.css";
+@import "@fontsource/cormorant-garamond/500-italic.css";
+@import "@fontsource-variable/hanken-grotesk";
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Hanken Grotesk Variable", system-ui, sans-serif;
+
+  /* Forest palette: deep pine neutrals, bone surfaces, one amber accent */
+  --color-pine-950: #12201a;
+  --color-pine-900: #1a2d24;
+  --color-pine-800: #23402f;
+  --color-pine-700: #2f5540;
+  --color-pine-600: #3d6b52;
+  --color-pine-200: #c2d4c8;
+  --color-pine-100: #dde8e0;
+
+  --color-bone-50: #f6f5f0;
+  --color-bone-100: #eeece3;
+  --color-bone-200: #e0ddd0;
+
+  --color-accent: #b45309;
+  --color-accent-strong: #92400e;
+
+  /* semantic tokens, swapped in dark mode below */
+  --color-surface: var(--color-bone-50);
+  --color-surface-raised: #fffefb;
+  --color-surface-sunken: var(--color-bone-100);
+  --color-ink: var(--color-pine-950);
+  --color-ink-soft: #47564e;
+  --color-line: #d8d5c8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-surface: var(--color-pine-950);
+    --color-surface-raised: var(--color-pine-900);
+    --color-surface-sunken: #0d1813;
+    --color-ink: var(--color-bone-50);
+    --color-ink-soft: #a9bcb0;
+    --color-line: #2e453a;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+/* Image placeholders keep composition when photography is still loading */
+img {
+  background-color: var(--color-surface-sunken);
+}
