@@ -1,16 +1,16 @@
+import { Link } from "react-router-dom"
 import { Reveal } from "@/components/Reveal"
-import { img } from "@/lib/utils"
+import { images } from "@/lib/images"
 
-export function Dining() {
+export function DiningTeaser() {
   return (
-    <section id="dining" className="relative scroll-mt-20">
+    <section className="relative">
       <div className="relative min-h-[80dvh]">
         <img
-          src={img("ashbourne-garden-restaurant-evening", 1800, 1000)}
-          alt="Tables set for dinner in the glass-roofed garden restaurant"
-          width={1800}
-          height={1000}
-          loading="lazy"
+          src={images.restaurantDark}
+          alt="Tables set for dinner in the garden restaurant, low light on dark wood"
+          width={1600}
+          height={1066}
           className="absolute inset-0 h-full w-full object-cover"
         />
         <div className="absolute inset-0 bg-pine-950/55" />
@@ -27,12 +27,12 @@ export function Dining() {
               Breakfast from 7am, dinner from 6pm, and the kitchen stays open
               for residents until 11.
             </p>
-            <a
-              href="#location"
+            <Link
+              to="/dining"
               className="mt-8 inline-block rounded-full border border-bone-50/60 px-6 py-3 text-sm font-semibold text-bone-50 backdrop-blur-sm transition-colors duration-200 hover:bg-bone-50/10"
             >
-              Plan your visit
-            </a>
+              See dining
+            </Link>
           </Reveal>
         </div>
       </div>

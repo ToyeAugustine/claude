@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from "motion/react"
-import { img } from "@/lib/utils"
+import { images } from "@/lib/images"
 import { BookingBar } from "@/components/BookingBar"
 
 export function Hero() {
@@ -43,10 +43,10 @@ export function Hero() {
           className="relative hidden lg:block"
         >
           <img
-            src={img("ashbourne-georgian-hotel-facade", 980, 1240)}
-            alt="The Georgian stone facade of The Ashbourne at dusk, warm light in the tall windows"
-            width={980}
-            height={1240}
+            src={images.heroCorridor}
+            alt="The lamplit corridor of The Ashbourne, chandeliers along a deep red runner"
+            width={1400}
+            height={933}
             fetchPriority="high"
             className="h-[78dvh] w-full rounded-2xl object-cover"
           />

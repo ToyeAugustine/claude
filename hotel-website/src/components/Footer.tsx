@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom"
+
 export function Footer() {
   return (
     <footer className="border-t border-(--color-line) py-14">
@@ -12,10 +14,9 @@ export function Footer() {
         <div className="text-sm">
           <p className="font-semibold">Visit</p>
           <ul className="mt-3 space-y-2 text-(--color-ink-soft)">
-            <li><a href="#rooms" className="hover:text-(--color-ink)">Rooms</a></li>
-            <li><a href="#amenities" className="hover:text-(--color-ink)">Amenities</a></li>
-            <li><a href="#dining" className="hover:text-(--color-ink)">Dining</a></li>
-            <li><a href="#location" className="hover:text-(--color-ink)">Location</a></li>
+            <li><Link to="/rooms" className="hover:text-(--color-ink)">Rooms</Link></li>
+            <li><Link to="/dining" className="hover:text-(--color-ink)">Dining</Link></li>
+            <li><Link to="/location" className="hover:text-(--color-ink)">Location</Link></li>
           </ul>
         </div>
         <div className="text-sm">

@@ -1,6 +1,6 @@
-import { Barbell, Flower, SwimmingPool, Wine } from "@phosphor-icons/react"
+import { Armchair, Barbell, Flower, Wine } from "@phosphor-icons/react"
 import { Reveal } from "@/components/Reveal"
-import { img } from "@/lib/utils"
+import { images } from "@/lib/images"
 
 export function Amenities() {
   return (
@@ -16,20 +16,19 @@ export function Amenities() {
           <Reveal className="md:col-span-2 md:row-span-2">
             <div className="relative h-full min-h-[320px] overflow-hidden rounded-2xl">
               <img
-                src={img("ashbourne-indoor-pool-stone", 1000, 1100)}
-                alt="The vaulted stone pool room in the hotel basement"
-                width={1000}
-                height={1100}
-                loading="lazy"
+                src={images.drawingRoom}
+                alt="The drawing room: velvet armchairs under the original plasterwork and chandeliers"
+                width={1300}
+                height={865}
                 className="absolute inset-0 h-full w-full object-cover"
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-pine-950/85 to-transparent p-6 pt-16">
-                <SwimmingPool size={26} className="text-bone-50" />
+                <Armchair size={26} className="text-bone-50" />
                 <h3 className="mt-2 font-display text-2xl font-semibold text-bone-50">
-                  Pool and steam room
+                  The drawing room
                 </h3>
                 <p className="mt-1 text-sm text-bone-50/90">
-                  A 15-metre pool under the original stone vaults. Open 6am to 10pm.
+                  Coffee and papers by day, whisky by the fire after dinner. Residents only.
                 </p>
               </div>
             </div>
@@ -62,11 +61,10 @@ export function Amenities() {
           <Reveal delay={0.18}>
             <div className="relative h-full min-h-[220px] overflow-hidden rounded-2xl">
               <img
-                src={img("ashbourne-bar-dark-wood", 700, 700)}
-                alt="The dark-panelled bar off the lobby"
-                width={700}
-                height={700}
-                loading="lazy"
+                src={images.bar}
+                alt="Bartenders at work behind the bar off the lobby"
+                width={1000}
+                height={631}
                 className="absolute inset-0 h-full w-full object-cover"
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-pine-950/85 to-transparent p-6 pt-14">
