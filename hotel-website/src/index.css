@@ -45,6 +45,25 @@
   }
 }
 
+/* explicit theme override (e.g. host page toggle) beats the media query */
+:root[data-theme="dark"] {
+  --color-surface: var(--color-pine-950);
+  --color-surface-raised: var(--color-pine-900);
+  --color-surface-sunken: #0d1813;
+  --color-ink: var(--color-bone-50);
+  --color-ink-soft: #a9bcb0;
+  --color-line: #2e453a;
+}
+
+:root[data-theme="light"] {
+  --color-surface: var(--color-bone-50);
+  --color-surface-raised: #fffefb;
+  --color-surface-sunken: var(--color-bone-100);
+  --color-ink: var(--color-pine-950);
+  --color-ink-soft: #47564e;
+  --color-line: #d8d5c8;
+}
+
 html {
   scroll-behavior: smooth;
   color-scheme: light dark;
