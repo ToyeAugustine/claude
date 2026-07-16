@@ -23,6 +23,15 @@ Static site: plain HTML, CSS, and minimal vanilla JS. No frameworks, no build st
 | 11 | Room names/tiers | Whole site | Standard / Superior / Executive Suite — match to the hotel's real tier names |
 | 12 | Canonical domain | `<link rel="canonical">` + OG tags in every page head | kingshotelandbar.com — replace with the real domain once bought |
 
+
+## Image note (v3)
+
+The soft room photos were **upscaled and sharpened** (Lanczos resample + unsharp
+mask), not AI super-resolved — no AI upscaler was available in this environment,
+and true detail cannot be invented from a low-resolution source. They read
+noticeably crisper, but the real fix is a proper photo shoot. Every image is
+still under 200 KB with a 480px mobile variant for fast 4G loading.
+
 ## Photo notes (important)
 
 - **Excluded:** the night photo labelled "Kings Hotel & Restaurant, A/C Non A/C Rooms"
