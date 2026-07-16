@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0F172A">
   <title>The Kings Lounge | 24-Hour Bar in Mushin Lagos near Yaba</title>
-  <meta name="description" content="The Kings Lounge at Kings Hotel & Bar, Mushin, Lagos: signature cocktails, cold beers, grills and music on the rooftop terrace. Open 24 hours. Reserve a table on WhatsApp.">
+  <meta name="description" content="The Kings Lounge at Kings Hotel & Bar, Mushin, Lagos: cocktails, cold beers, grills and music on the terrace. Food and drinks through the day and evening. Reserve a table on WhatsApp.">
   <link rel="canonical" href="https://kingshotelandbar.com/lounge.html">
   <!-- VERIFY: canonical domain (kingshotelandbar.com) once the real domain is bought -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%230F172A'/%3E%3Cpath d='M4 8.5l3.4 3.4L12 6.7l4.6 5.2L20 8.5V17a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V8.5z' fill='%23D4AF37'/%3E%3C/svg%3E">
   <meta property="og:type" content="website">
   <meta property="og:title" content="The Kings Lounge | 24-Hour Bar in Mushin Lagos near Yaba">
-  <meta property="og:description" content="The Kings Lounge at Kings Hotel & Bar, Mushin, Lagos: signature cocktails, cold beers, grills and music on the rooftop terrace. Open 24 hours. Reserve a table on WhatsApp.">
+  <meta property="og:description" content="The Kings Lounge at Kings Hotel & Bar, Mushin, Lagos: cocktails, cold beers, grills and music on the terrace. Food and drinks through the day and evening. Reserve a table on WhatsApp.">
   <meta property="og:image" content="https://kingshotelandbar.com/images/og-image.jpg">
   <meta property="og:locale" content="en_NG">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,6 +21,20 @@
   <link rel="preload" as="image" href="images/lounge-terrace.jpg" imagesrcset="images/lounge-terrace-480.jpg 480w, images/lounge-terrace.jpg 1080w" imagesizes="100vw">
 </head>
 <body>
+<!-- ============================================================
+     BRAND NAME  (currently: "Kings Hotel & Bar")
+     Real signage reads "KING'S HOTEL AND SUITES" - confirm the exact
+     name on the hotel's Google Maps listing, then swap it in ALL of
+     these places (same on every page):
+       1. Header logo:      .logo  ->  KINGS <span>HOTEL & BAR</span>
+       2. Footer logo:      .site-footer .logo (same markup)
+       3. Footer copyright: .footer-note  ("Kings Hotel & Bar, Mushin...")
+       4. <title> tag        (in <head>)
+       5. <meta name=description>  and  og:title / og:description
+       6. JSON-LD "name" (index.html + contact.html structured data)
+       7. Alt text mentioning "Kings Hotel and Suites" on the exterior photo
+     See VERIFY.md at the project root for the full checklist.
+============================================================ -->
 <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -46,20 +60,21 @@
     <section class="hero page-hero" aria-label="The Kings Lounge">
       <div class="hero-media">
         <!-- REPLACE: lounge terrace or bar photo -->
-        <img src="images/lounge-terrace.jpg" srcset="images/lounge-terrace-480.jpg 480w, images/lounge-terrace.jpg 1068w" sizes="100vw" alt="The rooftop terrace of The Kings Lounge, tables and chairs ready for the evening" width="1068" height="712" fetchpriority="high">
+        <img src="images/lounge-terrace.jpg" srcset="images/lounge-terrace-480.jpg 480w, images/lounge-terrace.jpg 1068w" sizes="100vw" alt="The open-air terrace of The Kings Lounge, tables and chairs ready for the evening" width="1068" height="712" fetchpriority="high">
       </div>
       <div class="container hero-inner">
         <h1>The Kings Lounge</h1>
-        <p class="tagline">Mushin's liveliest rooftop. The bar never closes.</p>
+        <p class="tagline">A relaxed terrace for food, drinks, and good company.</p>
       </div>
     </section>
 
     <section aria-labelledby="story-title">
       <div class="container">
         <h2 class="section-title" id="story-title">Where the street comes to unwind</h2>
-        <p style="color:var(--text-soft);margin-top:14px">Start with a chapman done properly or one of our signature cocktails, then let the kitchen send up suya, grilled fish, and small chops while the DJ warms the terrace. Fridays and Saturdays run hottest; Sundays are for slow afternoons and cold bottles.</p>
-        <p style="color:var(--text-soft);margin-top:12px">Hotel guests get first call on tables, but the terrace belongs to everyone. Come up, sit down, and stay as long as Lagos lets you.</p>
-        <p class="mt-2" style="font-weight:700;color:var(--navy)">Open 24 hours, every day.</p>
+        <p style="color:var(--text-soft);margin-top:14px">Start with a chapman done properly or a cold beer, then let the kitchen send up suya, grilled fish, and small chops. Fridays and Saturdays bring the DJ; Sundays are for slow afternoons and cold bottles.</p>
+        <p style="color:var(--text-soft);margin-top:12px">Hotel guests get first call on tables, but the terrace is open to all. Come by, sit down, and stay a while.</p>
+        <p class="mt-2" style="font-weight:700;color:var(--navy)">Food and drinks through the day and into the evening.</p>
+        <!-- VERIFY: confirm the lounge opening hours before publishing -->
         <a class="btn btn-gold mt-2" href="https://wa.me/2349011434406?text=Hello%2C%20I%27d%20like%20to%20reserve%20a%20table%20at%20The%20Kings%20Lounge." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.5 3.9 2.6 1.1 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/></svg>Reserve a table on WhatsApp</a>
       </div>
     </section>
@@ -67,9 +82,9 @@
     <section aria-label="Lounge photos" style="padding-top:0">
       <div class="container">
         <div class="gallery-grid">
-          <button type="button" data-lightbox aria-label="View photo: rooftop terrace">
+          <button type="button" data-lightbox aria-label="View photo: terrace">
             <!-- REPLACE: lounge photo 1 -->
-          <img src="images/lounge-terrace.jpg" srcset="images/lounge-terrace-480.jpg 480w, images/lounge-terrace.jpg 1068w" sizes="(min-width: 768px) 33vw, 100vw" alt="Rooftop terrace with branded tables set for the evening" width="1068" height="712" loading="lazy">
+          <img src="images/lounge-terrace.jpg" srcset="images/lounge-terrace-480.jpg 480w, images/lounge-terrace.jpg 1068w" sizes="(min-width: 768px) 33vw, 100vw" alt="The terrace with branded tables set for the evening" width="1068" height="712" loading="lazy">
           </button>
           <button type="button" data-lightbox aria-label="View photo: reception welcome">
             <!-- REPLACE: lounge photo 2 -->
@@ -103,7 +118,7 @@
         <ul class="footer-links">
           <li><a href="tel:+2349011434406">+234 901 143 4406</a></li>
           <li><a href="https://wa.me/2349011434406?text=Hello%20Kings%20Hotel%2C%20I%27d%20like%20to%20make%20a%20booking." target="_blank" rel="noopener">WhatsApp us</a></li>
-          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram<!-- REPLACE: Instagram handle URL --></a></li>
+          <!-- Instagram link removed: add back only when a real profile URL exists -->
         </ul>
       </div>
       <div>

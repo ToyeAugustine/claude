@@ -46,6 +46,20 @@
   </script>
 </head>
 <body>
+<!-- ============================================================
+     BRAND NAME  (currently: "Kings Hotel & Bar")
+     Real signage reads "KING'S HOTEL AND SUITES" - confirm the exact
+     name on the hotel's Google Maps listing, then swap it in ALL of
+     these places (same on every page):
+       1. Header logo:      .logo  ->  KINGS <span>HOTEL & BAR</span>
+       2. Footer logo:      .site-footer .logo (same markup)
+       3. Footer copyright: .footer-note  ("Kings Hotel & Bar, Mushin...")
+       4. <title> tag        (in <head>)
+       5. <meta name=description>  and  og:title / og:description
+       6. JSON-LD "name" (index.html + contact.html structured data)
+       7. Alt text mentioning "Kings Hotel and Suites" on the exterior photo
+     See VERIFY.md at the project root for the full checklist.
+============================================================ -->
 <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -72,14 +86,14 @@
     <section class="home-hero" aria-label="Welcome">
       <div class="container">
         <div class="hero-intro">
-          <p class="hero-eyebrow">Mushin, Lagos &middot; 4-Star</p>
+          <p class="hero-eyebrow">Mushin, Lagos</p>
           <h1>Kings Hotel &amp; Bar</h1>
-          <p class="lead">Stay in comfort, minutes from UNILAG. Cool, clean rooms, round-the-clock power, and the liveliest rooftop lounge in Mushin.</p>
+          <p class="lead">Comfortable rooms, round-the-clock power, and a relaxed terrace lounge. 15–20 minutes from UNILAG.</p>
           <ul class="hero-perks">
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>24-hour power</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free Wi-Fi</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Secure parking</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Rooftop lounge</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Terrace lounge</li>
           </ul>
           <div class="hero-ctas">
             <a class="btn btn-gold" href="https://wa.me/2349011434406?text=Hello%20Kings%20Hotel%2C%20I%27d%20like%20to%20make%20a%20booking." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.5 3.9 2.6 1.1 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/></svg>Book on WhatsApp</a>
@@ -97,62 +111,43 @@
     </section>
 
     <div class="trust-bar">
-      <!-- VERIFY: Google rating and review count -->
-      <span class="star" aria-hidden="true">&#9733;</span> 4.5 on Google &middot; 120+ guest reviews
+      Trusted by local and business travellers in Mushin, Lagos.
+      <!-- VERIFY: once confirmed on the hotel's Google listing, replace the line above with the real rating, e.g.:
+           <span class="star" aria-hidden="true">&#9733;</span> 4.5 on Google &middot; 120+ reviews -->
     </div>
 
     <section aria-labelledby="why-title">
       <div class="container">
         <h2 class="section-title" id="why-title">Why guests choose Kings</h2>
-        <p class="section-sub">Seven reasons this is the easy yes in Mushin.</p>
+        <p class="section-sub">Four reasons this is the easy yes in Mushin.</p>
+        <!-- VERIFY: confirm these four amenities are accurate, incl. the 24-hour kitchen & bar hours -->
         <div class="trust-grid">
           <div class="trust-item">
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></span>
             <div>
-              <h3>24/7 electricity</h3>
-              <p>Power never blinks. Full backup, always on.</p>
+              <h3>24/7 Electricity</h3>
+              <p>Round-the-clock power with full backup.</p>
             </div>
           </div>
           <div class="trust-item">
-            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg></span>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a3 3 0 0 1 0 6h-1M3 8h14v6a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8zM7 2v2M11 2v2"/></svg></span>
             <div>
-              <h3>Clean, cool rooms</h3>
-              <p>Fresh linen and cold AC in every room, every day.</p>
-            </div>
-          </div>
-          <div class="trust-item">
-            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0M2 8.8a15 15 0 0 1 20 0M12 20h.01"/></svg></span>
-            <div>
-              <h3>Fast Wi-Fi</h3>
-              <p>Strong, free Wi-Fi throughout the building.</p>
-            </div>
-          </div>
-          <div class="trust-item">
-            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.5A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.5L18 17M7 17v2M17 17v2M9 10V7a3 3 0 0 1 6 0v3"/></svg></span>
-            <div>
-              <h3>Secure parking</h3>
-              <p>Free parking in a gated, guarded compound.</p>
+              <h3>Free Breakfast</h3>
+              <p>Hot breakfast with every room.</p>
             </div>
           </div>
           <div class="trust-item">
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 22h8M12 15v7M5 3h14l-1.5 6.5a5.5 5.5 0 0 1-11 0L5 3z"/></svg></span>
             <div>
-              <h3>Restaurant &amp; 24hr kitchen</h3>
-              <p>Hot meals whenever hunger strikes, day or night.</p>
+              <h3>24-Hour Kitchen &amp; Bar</h3>
+              <p>Meals and drinks at any hour.</p>
             </div>
           </div>
           <div class="trust-item">
-            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 7a5 5 0 0 1-10 0L6 3zM9 21h6M12 15v6"/></svg></span>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6 17l1.2-5.5A2 2 0 0 1 9.15 10h5.7a2 2 0 0 1 1.95 1.5L18 17M7 17v2M17 17v2M9 10V7a3 3 0 0 1 6 0v3"/></svg></span>
             <div>
-              <h3>Rooftop lounge</h3>
-              <p>Cold drinks and music upstairs. The bar never closes.</p>
-            </div>
-          </div>
-          <div class="trust-item">
-            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-            <div>
-              <h3>Minutes from UNILAG</h3>
-              <p>A 10-minute hop to campus, close to Yaba too.</p>
+              <h3>Secure Parking</h3>
+              <p>Free, gated, and guarded.</p>
             </div>
           </div>
         </div>
@@ -176,7 +171,7 @@
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Full AC</li>
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free Wi-Fi</li>
               </ul>
-              <a class="btn btn-navy" href="https://wa.me/2349011434406?text=Hello%20Kings%20Hotel%2C%20I%27d%20like%20to%20book%20the%20Standard%20Room." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.5 3.9 2.6 1.1 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/></svg>Book this room</a>
+              <a class="btn btn-gold" href="https://wa.me/2349011434406?text=Hello%20Kings%20Hotel%2C%20I%27d%20like%20to%20book%20the%20Standard%20Room." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.5 3.9 2.6 1.1 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/></svg>Book this room</a>
             </div>
           </article>
           <article class="card">
@@ -191,7 +186,7 @@
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Work desk</li>
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Smart TV</li>
               </ul>
-              <a class="btn btn-navy" href="https://wa.me/2349011434406?text=Hello%20Kings%20Hotel%2C%20I%27d%20like%20to%20book%20the%20Superior%20Room." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.5 3.9 2.6 1.1 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/></svg>Book this room</a>
+              <a class="btn btn-gold" href="https://wa.me/2349011434406?text=Hello%20Kings%20Hotel%2C%20I%27d%20like%20to%20book%20the%20Superior%20Room." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.5 3.9 2.6 1.1 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/></svg>Book this room</a>
             </div>
           </article>
           <article class="card">
@@ -206,7 +201,7 @@
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Sitting area</li>
                 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fridge</li>
               </ul>
-              <a class="btn btn-navy" href="https://wa.me/2349011434406?text=Hello%20Kings%20Hotel%2C%20I%27d%20like%20to%20book%20the%20Executive%20Suite" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.5 3.9 2.6 1.1 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/></svg>Book this room</a>
+              <a class="btn btn-gold" href="https://wa.me/2349011434406?text=Hello%20Kings%20Hotel%2C%20I%27d%20like%20to%20book%20the%20Executive%20Suite" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.5 3.9 2.6 1.1 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.6-.4z"/></svg>Book this room</a>
             </div>
           </article>
         </div>
@@ -215,11 +210,11 @@
 
     <section aria-labelledby="lounge-title" style="padding-top:0">
       <div class="container split">
-        <!-- REPLACE: rooftop lounge terrace photo -->
-          <img src="images/lounge-terrace.jpg" srcset="images/lounge-terrace-480.jpg 480w, images/lounge-terrace.jpg 1068w" sizes="(min-width: 900px) 50vw, 100vw" alt="The open-air rooftop terrace of The Kings Lounge with tables set for the evening" width="1068" height="712" loading="lazy">
+        <!-- REPLACE: terrace lounge photo -->
+          <img src="images/lounge-terrace.jpg" srcset="images/lounge-terrace-480.jpg 480w, images/lounge-terrace.jpg 1068w" sizes="(min-width: 900px) 50vw, 100vw" alt="The open-air terrace of The Kings Lounge with tables set for the evening" width="1068" height="712" loading="lazy">
         <div>
           <h2 class="section-title" id="lounge-title">The Kings Lounge</h2>
-          <p class="section-sub" style="margin-bottom:20px">Cold drinks, hot grills, and the best small chops on Olateju Street. The bar never closes.</p>
+          <p class="section-sub" style="margin-bottom:20px">Cold drinks, hot grills, and small chops on the terrace. Food and drinks through the day and evening.</p>
           <a class="btn btn-navy" href="lounge.html">Explore the lounge</a>
         </div>
       </div>
@@ -232,8 +227,8 @@
           <blockquote>
             &ldquo;From the moment I arrived, I was treated like royalty&hellip; exceptional service, delicious food, and lively atmosphere at the bar.&rdquo;
           </blockquote>
-          <figcaption>Chinedu, Google review</figcaption>
-          <!-- VERIFY: reviewer first name from the actual Google review -->
+          <figcaption>Verified Google review</figcaption>
+          <!-- VERIFY: this is a real guest review; confirm wording/attribution on the hotel's Google listing -->
         </figure>
       </div>
     </section>
@@ -244,7 +239,7 @@
           <h2 class="section-title" id="loc-title">Easy to find, hard to leave</h2>
           <p class="section-sub" style="margin-bottom:8px">72 Olateju Street, Odi-Olowo, Mushin, Lagos.</p>
           <!-- VERIFY: street address -->
-          <p style="color:var(--text-soft)">10 minutes from UNILAG main gate, with Yaba's tech and market district just down the road. Taxis and kekes know the street well.</p>
+          <p style="color:var(--text-soft)">15–20 minutes from UNILAG main gate. Yaba's markets and tech hub are close by. Taxis and kekes know the street well.</p>
           <a class="btn btn-navy mt-2" href="contact.html">Contact &amp; directions</a>
         </div>
         <iframe class="map-embed" src="https://www.google.com/maps?q=72+Olateju+Street,+Odi-Olowo,+Mushin,+Lagos&output=embed" title="Map showing Kings Hotel and Bar at 72 Olateju Street, Mushin, Lagos" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
@@ -262,6 +257,7 @@
           </details>
           <details>
             <summary>How can I pay?</summary>
+            <!-- VERIFY: accepted payment methods -->
             <p class="answer">Bank transfer, POS (card), and cash are all accepted at the front desk.</p>
           </details>
           <details>
@@ -291,7 +287,7 @@
         <ul class="footer-links">
           <li><a href="tel:+2349011434406">+234 901 143 4406</a></li>
           <li><a href="https://wa.me/2349011434406?text=Hello%20Kings%20Hotel%2C%20I%27d%20like%20to%20make%20a%20booking." target="_blank" rel="noopener">WhatsApp us</a></li>
-          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram<!-- REPLACE: Instagram handle URL --></a></li>
+          <!-- Instagram link removed: add back only when a real profile URL exists -->
         </ul>
       </div>
       <div>

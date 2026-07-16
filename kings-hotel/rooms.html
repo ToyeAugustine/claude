@@ -21,6 +21,20 @@
   <link rel="preload" as="image" href="images/room-standard.jpg" imagesrcset="images/room-standard-480.jpg 480w, images/room-standard.jpg 1080w" imagesizes="100vw">
 </head>
 <body>
+<!-- ============================================================
+     BRAND NAME  (currently: "Kings Hotel & Bar")
+     Real signage reads "KING'S HOTEL AND SUITES" - confirm the exact
+     name on the hotel's Google Maps listing, then swap it in ALL of
+     these places (same on every page):
+       1. Header logo:      .logo  ->  KINGS <span>HOTEL & BAR</span>
+       2. Footer logo:      .site-footer .logo (same markup)
+       3. Footer copyright: .footer-note  ("Kings Hotel & Bar, Mushin...")
+       4. <title> tag        (in <head>)
+       5. <meta name=description>  and  og:title / og:description
+       6. JSON-LD "name" (index.html + contact.html structured data)
+       7. Alt text mentioning "Kings Hotel and Suites" on the exterior photo
+     See VERIFY.md at the project root for the full checklist.
+============================================================ -->
 <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -165,7 +179,7 @@
         <ul class="footer-links">
           <li><a href="tel:+2349011434406">+234 901 143 4406</a></li>
           <li><a href="https://wa.me/2349011434406?text=Hello%20Kings%20Hotel%2C%20I%27d%20like%20to%20make%20a%20booking." target="_blank" rel="noopener">WhatsApp us</a></li>
-          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram<!-- REPLACE: Instagram handle URL --></a></li>
+          <!-- Instagram link removed: add back only when a real profile URL exists -->
         </ul>
       </div>
       <div>

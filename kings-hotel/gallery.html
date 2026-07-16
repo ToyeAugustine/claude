@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0F172A">
   <title>Photo Gallery | Kings Hotel &amp; Bar, Mushin Lagos</title>
-  <meta name="description" content="See Kings Hotel & Bar in Mushin, Lagos: rooms, the rooftop lounge, reception and the building on Olateju Street, minutes from Yaba and UNILAG.">
+  <meta name="description" content="See Kings Hotel & Bar in Mushin, Lagos: rooms, the terrace lounge, reception and the building on Olateju Street, minutes from Yaba and UNILAG.">
   <link rel="canonical" href="https://kingshotelandbar.com/gallery.html">
   <!-- VERIFY: canonical domain (kingshotelandbar.com) once the real domain is bought -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%230F172A'/%3E%3Cpath d='M4 8.5l3.4 3.4L12 6.7l4.6 5.2L20 8.5V17a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V8.5z' fill='%23D4AF37'/%3E%3C/svg%3E">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Photo Gallery | Kings Hotel &amp; Bar, Mushin Lagos">
-  <meta property="og:description" content="See Kings Hotel & Bar in Mushin, Lagos: rooms, the rooftop lounge, reception and the building on Olateju Street, minutes from Yaba and UNILAG.">
+  <meta property="og:description" content="See Kings Hotel & Bar in Mushin, Lagos: rooms, the terrace lounge, reception and the building on Olateju Street, minutes from Yaba and UNILAG.">
   <meta property="og:image" content="https://kingshotelandbar.com/images/og-image.jpg">
   <meta property="og:locale" content="en_NG">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,6 +20,20 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+<!-- ============================================================
+     BRAND NAME  (currently: "Kings Hotel & Bar")
+     Real signage reads "KING'S HOTEL AND SUITES" - confirm the exact
+     name on the hotel's Google Maps listing, then swap it in ALL of
+     these places (same on every page):
+       1. Header logo:      .logo  ->  KINGS <span>HOTEL & BAR</span>
+       2. Footer logo:      .site-footer .logo (same markup)
+       3. Footer copyright: .footer-note  ("Kings Hotel & Bar, Mushin...")
+       4. <title> tag        (in <head>)
+       5. <meta name=description>  and  og:title / og:description
+       6. JSON-LD "name" (index.html + contact.html structured data)
+       7. Alt text mentioning "Kings Hotel and Suites" on the exterior photo
+     See VERIFY.md at the project root for the full checklist.
+============================================================ -->
 <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -51,9 +65,9 @@
             <!-- REPLACE: exterior photo -->
           <img src="images/exterior.jpg" srcset="images/exterior-480.jpg 480w, images/exterior.jpg 1080w" sizes="(min-width: 768px) 33vw, 100vw" alt="Kings Hotel and Suites building with its red rooftop sign, seen from the street" width="1080" height="720" loading="lazy">
           </button>
-          <button type="button" data-lightbox aria-label="View photo: open-air rooftop terrace of the kings lounge with tables and chairs">
+          <button type="button" data-lightbox aria-label="View photo: open-air terrace of the kings lounge with tables and chairs">
             <!-- REPLACE: lounge terrace photo -->
-          <img src="images/lounge-terrace.jpg" srcset="images/lounge-terrace-480.jpg 480w, images/lounge-terrace.jpg 1068w" sizes="(min-width: 768px) 33vw, 100vw" alt="Open-air rooftop terrace of The Kings Lounge with tables and chairs" width="1068" height="712" loading="lazy">
+          <img src="images/lounge-terrace.jpg" srcset="images/lounge-terrace-480.jpg 480w, images/lounge-terrace.jpg 1068w" sizes="(min-width: 768px) 33vw, 100vw" alt="Open-air terrace of The Kings Lounge with tables and chairs" width="1068" height="712" loading="lazy">
           </button>
           <button type="button" data-lightbox aria-label="View photo: a guest checking in with a smiling receptionist at the kings hotel front desk">
             <!-- REPLACE: reception photo -->
@@ -103,7 +117,7 @@
         <ul class="footer-links">
           <li><a href="tel:+2349011434406">+234 901 143 4406</a></li>
           <li><a href="https://wa.me/2349011434406?text=Hello%20Kings%20Hotel%2C%20I%27d%20like%20to%20make%20a%20booking." target="_blank" rel="noopener">WhatsApp us</a></li>
-          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram<!-- REPLACE: Instagram handle URL --></a></li>
+          <!-- Instagram link removed: add back only when a real profile URL exists -->
         </ul>
       </div>
       <div>
