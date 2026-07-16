@@ -21,7 +21,7 @@ Static site: plain HTML, CSS, and minimal vanilla JS. No frameworks, no build st
 | 9 | Instagram handle | Every page footer | placeholder link to instagram.com |
 | 10 | Reviewer first name | Home review section | "Chinedu" — confirm the actual reviewer's first name from Google |
 | 11 | Room names/tiers | Whole site | Standard / Superior / Executive Suite — match to the hotel's real tier names |
-| 12 | Canonical domain | `<link rel="canonical">` + OG tags in every page head | kingshotelandbar.com — replace with the real domain once bought |
+| 12 | Site base URL / domain | `<link rel="canonical">`, og:url, og:image, twitter:image (every page head) | Currently the Netlify URL (heartfelt-toffee-358a0e.netlify.app). Swap `BASE_URL` in gen-kings.py when a real domain is bought. See VERIFY.md. |
 
 
 ## Image note (v3)

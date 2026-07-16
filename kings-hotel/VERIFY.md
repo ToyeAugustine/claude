@@ -19,7 +19,8 @@ Currently shown as "Kings Hotel & Bar" throughout.
 
 | # | Fact | Current placeholder | Where |
 |---|------|---------------------|-------|
-| 1 | Google rating & review count | **Removed** from the page; neutral line "Trusted by local and business travellers" shows instead | index.html:114 (commented example to reinstate at :115–116) |
+| 1a | Google rating "4.5" | Shown in the hero trust bar | index.html (trust bar, `<!-- VERIFY -->` above it) |
+| 1b | Review count "120+ guest reviews" | Shown in the hero trust bar | index.html (same line) |
 | 2 | Standard Room price | From ₦18,000 / night | index.html:167, rooms.html:82 |
 | 3 | Superior Room price | From ₦25,000 / night | index.html:182, rooms.html:113 |
 | 4 | Executive Suite price | From ₦40,000 / night | index.html:197, rooms.html:144 |
@@ -33,7 +34,7 @@ Currently shown as "Kings Hotel & Bar" throughout.
 | 12 | Room names / tiers | Standard / Superior / Executive Suite | rooms.html, index.html |
 | 13 | Phone number | +234 901 143 4406 | footer + contact.html:87 |
 | 14 | Street address | 72 Olateju Street, Odi-Olowo, Mushin, Lagos | footer + contact.html:100 |
-| 15 | Canonical domain | kingshotelandbar.com | `<link rel="canonical">` + OG tags, every page head |
+| 15 | Site base URL / domain | https://heartfelt-toffee-358a0e.netlify.app (Netlify) — used for canonical, og:url, og:image, twitter:image on every page. Change `BASE_URL` in `gen-kings.py` (or find-and-replace the Netlify host) once a real domain is bought | every page head |
 | 16 | Instagram | **Link removed** — add back only when a real profile URL exists | footer comment, every page |
 
 ## Photos to confirm
